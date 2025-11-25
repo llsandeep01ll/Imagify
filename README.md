@@ -1,4 +1,4 @@
-<img width="1824" height="866" alt="Screenshot 2025-11-25 195220" src="https://github.com/user-attachments/assets/0f342aee-a9ae-455c-bb55-a5ccb6916347" /># Imagify
+# Imagify
 
 
 ## Description

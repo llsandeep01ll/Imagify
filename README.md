@@ -1,14 +1,21 @@
-# Imagify
+<img width="1824" height="866" alt="Screenshot 2025-11-25 195220" src="https://github.com/user-attachments/assets/0f342aee-a9ae-455c-bb55-a5ccb6916347" /># Imagify
+
 
 ## Description
 Imagify is an AI-powered image generation SaaS web application built with the MERN stack. It uses the Clipdrop API to generate high-quality images and includes a secure login/signup system.
 
----
+--
 
 ## Features
 - AI-based image generation using the Clipdrop API.
 - User authentication system with login and signup functionality.
 - Clean and modern user interface.
+
+## 📸 Working Model (Screenshots)
+### 🏠 Homepage
+![Homepage](Uploading Screenshot 2025-11-25 195220.png)
+
+
 
 ---
 

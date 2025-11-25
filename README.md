@@ -13,7 +13,7 @@ Imagify is an AI-powered image generation SaaS web application built with the ME
 
 ##  Working Model (Screenshots)
 ###  Homepage
-![Homepage](https://github.com/user-attachments/assets/15178a26-68f9-4fca-a920-495fef0adf54)
+![Homepage](https://github.com/user-attachments/assets/51826a89-c173-46c2-8458-c53262d5bffd)
 ### Login Page
 ![Login Page](https://github.com/user-attachments/assets/47288493-9590-4299-8c22-acc1c5f991be)
 ###  Image Generator Interface
